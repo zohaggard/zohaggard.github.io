@@ -70,17 +70,6 @@
       margin-bottom: 0.75rem;
     }
 
-    .job-market-badge {
-      display: inline-block;
-      background: #e8f1fb;
-      color: var(--accent);
-      font-size: 0.85rem;
-      font-weight: 600;
-      padding: 0.2rem 0.65rem;
-      border-radius: 4px;
-      margin-bottom: 0.9rem;
-    }
-
     .links {
       display: flex;
       flex-wrap: wrap;
@@ -128,7 +117,7 @@
       margin-bottom: 0.9rem;
     }
 
-    /* Publications List */
+    /* Publications & Outreach Lists */
     .pub-list {
       list-style: none;
       padding-left: 0;
@@ -157,22 +146,6 @@
     .pub-links {
       margin-top: 0.3rem;
       font-size: 0.88rem;
-    }
-
-    /* Hobbies */
-    .hobbies-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      list-style: none;
-    }
-
-    .hobbies-list li {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      padding: 0.35rem 0.8rem;
-      border-radius: 20px;
-      font-size: 0.92rem;
     }
 
     footer {
@@ -205,7 +178,6 @@
     <div class="bio-info">
       <h1>Zoë Haggard</h1>
       <p class="subtitle">PhD Candidate in Astrophysics, University of California, Los Angeles (UCLA)</p>
-      <span class="job-market-badge">On the 2026–2027 Job Market</span>
       <p>
         I am a PhD candidate in the UCLA Galactic Center Group studying interstellar dust extinction, young stars, and stellar kinematics in the Milky Way's central parsec using high-resolution adaptive optics imaging and astrometry.
       </p>
@@ -224,10 +196,27 @@
   <section id="research">
     <h2>Research</h2>
     <p>
-      My research focuses on the Milky Way's Galactic Center, combining long-baseline multi-color near-infrared photometry, astrometry, and adaptive optics observations from the W. M. Keck Observatory to probe the environment around Sagittarius A*.
+      My research focuses on the Milky Way's Galactic Center, combining long-baseline near-infrared photometry, astrometry, and high-resolution adaptive optics observations from the W. M. Keck Observatory to probe the structure and dynamics of the central parsec around Sagittarius A*.
     </p>
+
+    <h3>Kinematics of Young Stars at the Galactic Center</h3>
     <p>
-      In particular, I investigate interstellar dust extinction toward the central parsec using high-proper-motion stars, as well as the inner structure and kinematics of the young clockwise stellar disk.
+      I investigate the orbital and kinematic dynamics of young stars in the Milky Way's central parsec, using precision astrometry and spectroscopy to understand their formation history, spatial distribution, and dynamical evolution in the vicinity of the supermassive black hole.
+    </p>
+
+    <h3>Extended Mass</h3>
+    <p>
+      I work on constraining the distribution of extended mass—such as stellar remnants and dark matter—within the central parsec around Sgr A* by analyzing stellar orbits and long-term dynamical signatures.
+    </p>
+
+    <h3>Sgr A* Environment</h3>
+    <p>
+      I characterize the local environment surrounding Sagittarius A*, including mapping interstellar dust extinction using high-proper-motion stars and studying how stars, gas, and dust interact near the Galactic Center.
+    </p>
+
+    <h3>Adaptive Optics (KAPA)</h3>
+    <p>
+      I contribute to the Keck All Sky Precision Adaptive Optics (KAPA) project, helping characterize on-sky performance and capabilities to deliver sharper, more accurate near-infrared imaging and astrometry across the Galactic Center and beyond.
     </p>
   </section>
 
@@ -276,24 +265,44 @@
       </li>
       <li>
         <span class="pub-title">New Evidence for a Flux-independent Spectral Index of Sgr A* in the Near-infrared</span>
-        Hadrien Paugnat, Tuan Do, Abhimat K. Gautam, ..., <strong>Zoë Haggard</strong> et al. (2024).
-        <span class="pub-venue">Article / Preprint (December 2024)</span>.
+        Hadrien Paugnat, Tuan Do, Abhimat K. Gautam, Gregory D. Martinez, Andrea M. Ghez, Shoko Sakai, Grant C. Weldon, Matthew W. Hosek Jr., <strong>Zoë Haggard</strong>, Kelly Kosmo O'Neil, Eric E. Becklin, Gunther Witzel, Jessica R. Lu, Keith Matthews (2024).
+        <span class="pub-venue">The Astrophysical Journal</span>.
         <div class="pub-links">
-          <a href="#" target="_blank" rel="noopener">[arXiv / ADS]</a>
+          <a href="https://arxiv.org/abs/2411.11966" target="_blank" rel="noopener">[arXiv:2411.11966]</a> &middot;
+          <a href="https://doi.org/10.3847/1538-4357/ad8ac6" target="_blank" rel="noopener">[DOI]</a>
+        </div>
+      </li>
+      <li>
+        <span class="pub-title">An Estimate of the Binary Star Fraction Among Young Stars at the Galactic Center: Possible Evidence of a Radial Dependence</span>
+        Abhimat K. Gautam, Tuan Do, Andrea M. Ghez, Devin S. Chu, Matthew W. Hosek Jr., Shoko Sakai, Smadar Naoz, Mark R. Morris, Anna Ciurlo, <strong>Zoë Haggard</strong>, Jessica R. Lu (2024).
+        <span class="pub-venue">The Astrophysical Journal</span>.
+        <div class="pub-links">
+          <a href="https://arxiv.org/abs/2401.12555" target="_blank" rel="noopener">[arXiv:2401.12555]</a> &middot;
+          <a href="https://doi.org/10.48550/arXiv.2401.12555" target="_blank" rel="noopener">[DOI]</a>
         </div>
       </li>
     </ul>
   </section>
 
-  <!-- HOBBIES -->
-  <section id="hobbies">
-    <h2>Beyond Research</h2>
-    <p>When I'm not analyzing Galactic Center data, you can usually find me:</p>
-    <ul class="hobbies-list">
-      <li>Hiking & Trail Running</li>
-      <li>Photography</li>
-      <li>Cooking / Baking</li>
-      <li>Reading</li>
+  <!-- OUTREACH -->
+  <section id="outreach">
+    <h2>Outreach</h2>
+    <p>
+      I am passionate about making astronomy accessible and engaging for students and the broader public.
+    </p>
+    <ul class="pub-list">
+      <li>
+        <span class="pub-title">Public Talks &amp; Planetarium Shows</span>
+        Add details about public lectures, Astronomy on Tap talks, planetarium presentations, or observatory open houses you have led or participated in.
+      </li>
+      <li>
+        <span class="pub-title">Mentorship &amp; Teaching</span>
+        Add details about undergraduate/high school mentorship, workshops, or teaching/TA roles.
+      </li>
+      <li>
+        <span class="pub-title">Science Communication &amp; Community Events</span>
+        Add details about K–12 school visits, science fairs, articles, or outreach organizations you're involved with.
+      </li>
     </ul>
   </section>
 
