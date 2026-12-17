@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zoë Haggard | PhD Candidate in Astrophysics</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #222222;
+      --muted: #555555;
+      --accent: #0b5394;
+      --border: #e5e7eb;
+      --card-bg: #f9fafb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header / Bio Section */
+    .profile-header {
+      display: flex;
+      gap: 2rem;
+      align-items: center;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 2rem;
+    }
+
+    .headshot {
+      width: 170px;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .bio-info h1 {
+      font-size: 2rem;
+      margin-bottom: 0.2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .job-market-badge {
+      display: inline-block;
+      background: #e8f1fb;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.2rem 0.65rem;
+      border-radius: 4px;
+      margin-bottom: 0.9rem;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.1rem;
+      margin-top: 0.9rem;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    .btn-cv {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 0.35rem 0.85rem;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .btn-cv:hover {
+      background: #083d6e;
+      text-decoration: none;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+      margin-bottom: 1rem;
+      color: #111111;
+    }
+
+    h3 {
+      font-size: 1.05rem;
+      margin: 1.25rem 0 0.6rem;
+      color: #333333;
+    }
+
+    p {
+      margin-bottom: 0.9rem;
+    }
+
+    /* Publications List */
+    .pub-list {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .pub-list li {
+      background: var(--card-bg);
+      border-left: 3px solid var(--accent);
+      padding: 0.85rem 1rem;
+      margin-bottom: 0.8rem;
+      border-radius: 0 4px 4px 0;
+      font-size: 0.95rem;
+    }
+
+    .pub-title {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .pub-venue {
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .pub-links {
+      margin-top: 0.3rem;
+      font-size: 0.88rem;
+    }
+
+    /* Hobbies */
+    .hobbies-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      list-style: none;
+    }
+
+    .hobbies-list li {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.8rem;
+      border-radius: 20px;
+      font-size: 0.92rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Mobile responsive */
+    @media (max-width: 640px) {
+      .profile-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.25rem;
+      }
+
+      .links {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BIO & HEADSHOT -->
+  <header class="profile-header">
+    <img src="headshot.jpg" alt="Zoë Haggard headshot" class="headshot">
+    <div class="bio-info">
+      <h1>Zoë Haggard</h1>
+      <p class="subtitle">PhD Candidate in Astrophysics, University of California, Los Angeles (UCLA)</p>
+      <span class="job-market-badge">On the 2026–2027 Job Market</span>
+      <p>
+        I am a PhD candidate in the UCLA Galactic Center Group studying interstellar dust extinction, young stars, and stellar kinematics in the Milky Way's central parsec using high-resolution adaptive optics imaging and astrometry.
+      </p>
+      <div class="links">
+        <a href="CV.pdf" target="_blank" class="btn-cv">Download CV</a>
+        <a href="https://orcid.org/0009-0004-0026-7757" target="_blank" rel="noopener">ORCID</a>
+        <a href="
